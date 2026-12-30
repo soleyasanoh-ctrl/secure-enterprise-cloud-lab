@@ -1,0 +1,16 @@
+Zone IT, client01 (172.16.0.241), 30/12/2026
+Extrait de la sortie du terminal, copiée depuis Windows.
+
+$ dig +short debian.org
+151.101.130.132
+151.101.194.132
+151.101.2.132
+151.101.66.132
+
+$ ping -c 3 172.16.1.33
+PING 172.16.1.33 (172.16.1.33) 56(84) bytes of data.
+--- 172.16.1.33 ping statistics ---
+3 packets transmitted, 0 received, 100% packet loss, time 2026ms
+
+$ nc -zv -w 3 172.16.1.66 5432
+nc: connect to 172.16.1.66 port 5432 (tcp) timed out: Operation now in progress
