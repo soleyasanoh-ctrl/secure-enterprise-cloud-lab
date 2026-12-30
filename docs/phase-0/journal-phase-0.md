@@ -16,7 +16,7 @@ Date : 28/12/2026. Phase 0 terminée. Le démarrage d'une première VM reste à 
 | Git et dépôt GitHub privé | historique et sauvegarde | en service |
 | Arborescence et .gitignore | organiser et bloquer les fichiers sensibles | faits |
 | Inventaire, plan IP, matrice de flux, schéma | concevoir avant de construire | dans docs/ |
-| Modèle de fiche de test | prouver chaque protection | dans docs/07-tests/ |
+| Modèle de fiche de test | prouver chaque protection | dans docs/ |
 | Cisco Packet Tracer | maquette de commutation | installé |
 
 ## Problèmes et solutions

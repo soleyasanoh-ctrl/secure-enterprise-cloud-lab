@@ -129,7 +129,7 @@ vlan-raw-device enp0s3
 
 Pour changer de zone, le `10` est remplacé par `20`, `30` ou `40`, puis la machine est redémarrée. À la fin de la phase 1, `client01` est dans la zone IT.
 
-Résultats : [T01](../07-tests/T01.md) et [T14](../07-tests/T14.md).
+Résultats : [T01](T01.md) et [T14](T14.md).
 
 ## 10. Écarts avec le guide
 
